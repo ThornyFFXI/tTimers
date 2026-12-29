@@ -122,6 +122,7 @@ function TimerGroup:Render(sprite, timers)
     end
 
     if (self.Settings.Enabled == false) then
+        self.TimerRenderer:DrawTimers(sprite, { X = 0, Y = 0 }, {}); -- Draws nothing, but clears stale hit boxes so hidden timers can't be hovered or clicked.
         return;
     end
 
